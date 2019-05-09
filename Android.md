@@ -8,6 +8,6 @@
             setEnterFadeDuration(400)
             setExitFadeDuration(400)
         }
-
         image.backgroundDrawable = animation
-        animation.start()`
+        animation.start()
+`
