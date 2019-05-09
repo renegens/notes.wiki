@@ -1,5 +1,7 @@
 ### Local python server
-`python -m SimpleHTTPServer 8001`
+`
+python -m SimpleHTTPServer 8001
+`
 
 ### Fetch and clear local branches
 `git fetch origin --prune`
