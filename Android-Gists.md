@@ -16,6 +16,11 @@ window.decorView.systemUiVisibility = View.SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION
 <color name="black_transparent">#99000000</color>
 ```
 
+### Change color of Status bar icons, add in your styles
+```xml
+<item name="android:windowLightStatusBar">true</item>
+```
+
 ### Apply windows insets for status bar if needed
 ```kotlin
 fun View.applyWindowsInsets() {
