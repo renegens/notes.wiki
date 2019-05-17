@@ -1,5 +1,10 @@
 # Get Ready for Android Q status bar and navigation bar
 
+### Read this about windows 
+[https://medium.com/androiddevelopers/windowinsets-listeners-to-layouts-8f9ccc8fa4d1](https://medium.com/androiddevelopers/windowinsets-listeners-to-layouts-8f9ccc8fa4d1)
+
+[https://www.youtube.com/watch?v=_mGDMVRO3iE&t=1451s](https://www.youtube.com/watch?v=_mGDMVRO3iE&t=1451s)
+
 ### Add inside your activity to draw behind the system navigation and status
 ```kotlin
 window.decorView.systemUiVisibility = View.SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION
