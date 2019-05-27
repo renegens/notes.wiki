@@ -3,6 +3,8 @@
 ### Read this about windows 
 [https://medium.com/androiddevelopers/windowinsets-listeners-to-layouts-8f9ccc8fa4d1](https://medium.com/androiddevelopers/windowinsets-listeners-to-layouts-8f9ccc8fa4d1)
 
+[https://proandroiddev.com/draw-under-status-bar-like-a-pro-db38cfff2870](https://proandroiddev.com/draw-under-status-bar-like-a-pro-db38cfff2870)
+
 ### You will need this in fragments
 [https://medium.com/androiddevelopers/windows-insets-fragment-transitions-9024b239a436](https://medium.com/androiddevelopers/windows-insets-fragment-transitions-9024b239a436)
 
