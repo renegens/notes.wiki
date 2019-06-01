@@ -2,11 +2,12 @@
 [https://www.raywenderlich.com/436090-null-safety-tutorial-in-kotlin-best-practices](https://www.raywenderlich.com/436090-null-safety-tutorial-in-kotlin-best-practices)
 
 ### Run for object execution
-`onStackChangeListener?.run {
+```
+onStackChangeListener?.run {
   invoke(files)
   println("pushing, calling " + toString())
 }
-`
+```
 ### varargs
 [https://proandroiddev.com/kotlins-vararg-and-spread-operator-4200c07d65e1?fbclid=IwAR3X04cokkZQoufzt-M16GC2KnIrTHS3vrgl82fCv2bXQVOGtmdG26fTZIg](https://proandroiddev.com/kotlins-vararg-and-spread-operator-4200c07d65e1?fbclid=IwAR3X04cokkZQoufzt-M16GC2KnIrTHS3vrgl82fCv2bXQVOGtmdG26fTZIg)
 ### Coroutines Explained
