@@ -16,7 +16,10 @@ window.decorView.systemUiVisibility = View.SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION
 ```
 ### Dark Theme Guide
 [https://medium.com/q42-engineering/android-dark-theme-b4d695f78c4f](https://medium.com/q42-engineering/android-dark-theme-b4d695f78c4f)
+
 [https://proandroiddev.com/android-dark-theme-implementation-recap-4fcffb0c4bff](https://proandroiddev.com/android-dark-theme-implementation-recap-4fcffb0c4bff)
+
+[https://medium.com/snapp-mobile/design-for-the-dark-theme-9a2185bbb1d5](https://medium.com/snapp-mobile/design-for-the-dark-theme-9a2185bbb1d5)
 
 ### Add inside your style
 ```xml
