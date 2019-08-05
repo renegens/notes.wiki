@@ -37,6 +37,9 @@ window.decorView.systemUiVisibility = View.SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION
 <item name="android:windowLightStatusBar">true</item>
 ```
 
+### Navigation
+[https://medium.com/androiddevelopers/gesture-navigation-going-edge-to-edge-812f62e4e83e](https://medium.com/androiddevelopers/gesture-navigation-going-edge-to-edge-812f62e4e83e)
+
 ### Apply windows insets for status bar if needed
 ```kotlin
 fun View.applyWindowsInsets() {
