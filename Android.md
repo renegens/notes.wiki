@@ -16,5 +16,7 @@
 [https://android.jlelse.eu/android-onboarding-hop-animation-1d1651b87e2c](https://android.jlelse.eu/android-onboarding-hop-animation-1d1651b87e2c)
 ### Animate toggle icons
 [https://android.jlelse.eu/using-statelistanimators-to-create-instagram-like-animation-db2676c9391](https://android.jlelse.eu/using-statelistanimators-to-create-instagram-like-animation-db2676c9391)
+### Animations Examples
+[https://github.com/android/animation](https://github.com/android/animation)
 ### Playing with Material Design Transitions
 [https://proandroiddev.com/playing-with-material-design-transitions-b3ea90c5794c](https://proandroiddev.com/playing-with-material-design-transitions-b3ea90c5794c)
